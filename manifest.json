@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Undermine Exchange Paid User",
+  "version": "1.0.0",
+  "description": "",
+  "content_scripts": [
+    {
+      "matches": ["https://undermine.exchange/*"],
+      "js": ["content.js"],
+      "run_at": "document_start"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["inject.js"],
+      "matches": ["https://undermine.exchange/*"]
+    }
+  ]
+}
